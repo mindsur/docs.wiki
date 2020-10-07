@@ -5,9 +5,8 @@
 # Create container
 ## Method1 : Download Images
 
-`lxc-create -n cent-lxc1 -t download -- -d centos -r 7 -a amd64`
+`lxc-create -t download -n nextcloud`
 
-`lxc-create -t download -n container1 -- -d ubuntu -r trusty -a amd64`
 
 Method2 : create image from repo
 
